@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jai Kumar (Ajro) | Portfolio</title>
+    <meta name="description" content="Portfolio of Jai Kumar, a Computer Systems Engineering student specializing in Embedded Systems, IoT, and Design.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Jai<span style="color:var(--text-main);">Kumar</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="theme-toggle" type="button">Dark mode</button>
+            <!-- Mobile Menu Placeholder -->
+            <div style="display: none; font-size: 1.5rem;">&#9776;</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="about" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content fade-in">
+                    <span class="hero-subtitle"> Engineering Student</span>
+                    <h1>Hi, I'm Jai Kumar </h1>
+                    <p class="hero-intro">
+                       Engineering smart systems, building connected solutions, and crafting technical stories creatively — specializing in programming, embedded systems, IoT, and impactful content creation.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-image fade-in delay-2">
+                    <img src="profile.png" alt="Jai Kumar">
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding skills-section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <span>My Toolbox</span>
+                    <h2>Technical Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- Category 1 -->
+                    <div class="skill-category fade-in delay-1">
+                        <h3>💻 Programming</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">MATLAB</span>
+                        </div>
+                    </div>
+                    <!-- Category 2 -->
+                    <div class="skill-category fade-in delay-2">
+                        <h3>🌐 Web Development</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">UI/UX Basics</span>
+                        </div>
+                    </div>
+                    <!-- Category 3 -->
+                    <div class="skill-category fade-in delay-3">
+                        <h3>🔌 Embedded & IoT</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Arduino UNO</span>
+                            <span class="skill-tag">ESP32-CAM</span>
+                            <span class="skill-tag">Sensors & Actuators</span>
+                            <span class="skill-tag">Edge Impulse ML</span>
+                        </div>
+                    </div>
+                    <!-- Category 4 -->
+                    <div class="skill-category fade-in delay-1">
+                        <h3>🛠 Tools & Software</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">AutoCAD</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Adobe Premiere</span>
+                        </div>
+                    </div>
+                    <!-- Category 5 -->
+                    <div class="skill-category fade-in delay-2">
+                        <h3>✨ Creative & Soft</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Graphic Design</span>
+                            <span class="skill-tag">Video Editing</span>
+                            <span class="skill-tag">Technical Writing</span>
+                            <span class="skill-tag">Communication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise / Interests -->
+        <section class="section-padding" style="background-color: var(--bg-body);">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <span>Focus Areas</span>
+                    <h2>Expertise & Interests</h2>
+                </div>
+                <div class="expertise-grid">
+                    <div class="expertise-item fade-in delay-1">
+                        <span class="expertise-icon">⚙️</span>
+                        <h4>Embedded Systems</h4>
+                    </div>
+                    <div class="expertise-item fade-in delay-2">
+                        <span class="expertise-icon">📡</span>
+                        <h4>IoT Solutions</h4>
+                    </div>
+                    <div class="expertise-item fade-in delay-3">
+                        <span class="expertise-icon">💻</span>
+                        <h4>Software Dev</h4>
+                    </div>
+                    <div class="expertise-item fade-in delay-1">
+                        <span class="expertise-icon">🎨</span>
+                        <h4>Design & Media</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding projects-section">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <span>Portfolio</span>
+                    <h2>Featured Projects</h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card fade-in delay-1">
+                        <div class="project-img">
+                            <img src="career councelling.jpeg" alt="AI Career Counseling Platform">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">AI Career Counseling Platform</h3>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">scikit-learn</span>
+                                <span class="tech-badge">TensorFlow</span>
+                                <span class="tech-badge">HTML/CSS/JS</span>
+                            </div>
+                            <p class="project-desc">AI-powered guidance platform that helps students discover suitable career paths and make informed academic decisions.</p>
+                            <p class="project-desc"><strong>Semester / Course:</strong> PEC Generative AI Training Cohort III Hackathon</p>
+                            <a class="project-link" href="https://github.com/ajrotech/AI-Career-Counseling-Plateform" target="_blank" rel="noopener">GitHub: AI-Career-Counseling-Plateform</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card fade-in delay-2">
+                        <div class="project-img">
+                            <img src="student portal.jpeg" alt="Student Portal">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Student Portal</h3>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Java</span>
+                                <span class="tech-badge">Swing</span>
+                                <span class="tech-badge">React.js</span>
+                                <span class="tech-badge">MySQL</span>
+                            </div>
+                            <p class="project-desc">Academic records portal built first with Java Swing and later upgraded into a modern React web interface.</p>
+                            <p class="project-desc"><strong>Semester / Course:</strong> Semester III / Java OOP & Web Development</p>
+                            <a class="project-link" href="https://github.com/ajrotech/Student--Portal" target="_blank" rel="noopener">GitHub: Student--Portal</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card fade-in delay-3">
+                        <div class="project-img">
+                            <img src="pnonebook.jpeg" alt="Phonebook Management System">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Phonebook Management System</h3>
+                            <div class="tech-stack">
+                                <span class="tech-badge">C++</span>
+                                <span class="tech-badge">File Handling</span>
+                            </div>
+                            <p class="project-desc">Contact manager with add, delete, search, and edit features to keep records organized and efficient.</p>
+                            <p class="project-desc"><strong>Semester / Course:</strong> Semester II / Programming Fundamentals</p>
+                            <a class="project-link" href="https://github.com/ajrotech/Phonebook-management-system" target="_blank" rel="noopener">GitHub: Phonebook-management-system</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card fade-in delay-1">
+                        <div class="project-img">
+                            <img src="sybercafe.jpeg" alt="CyberCafe Networking System">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">CyberCafe Networking System</h3>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Cisco Packet Tracer</span>
+                                <span class="tech-badge">C</span>
+                            </div>
+                            <p class="project-desc">Management system for cyber cafes to track users, sessions, and billing for streamlined operations.</p>
+                            <p class="project-desc"><strong>Semester / Course:</strong> Semester V / Computer Networking</p>
+                            <a class="project-link" href="https://github.com/ajrotech/CyberCafe-Networking-System" target="_blank" rel="noopener">GitHub: CyberCafe-Networking-System</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card fade-in delay-2">
+                        <div class="project-img">
+                            <img src="ANPR.jpeg" alt="Automatic Number Plate Recognition">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Automatic Number Plate Recognition (ANPR)</h3>
+                            <div class="tech-stack">
+                                <span class="tech-badge">MATLAB</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Image Processing</span>
+                            </div>
+                            <p class="project-desc">Signals and Systems project that detects number plates from vehicle images and reads characters using image processing techniques.</p>
+                            <p class="project-desc"><strong>Dates:</strong> Mar 2025 – May 2025</p>
+                            <p class="project-desc"><strong>Associated With:</strong> Sukkur IBA University</p>
+                            <a class="project-link" href="#">View Project</a>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-card fade-in delay-3">
+                        <div class="project-img">
+                            <img src="smart dustbin.jpeg" alt="Smart Dustbin Lid">
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Smart Dustbin Lid</h3>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Arduino Programming</span>
+                                <span class="tech-badge">Arduino</span>
+                                <span class="tech-badge">Electronics</span>
+                                <span class="tech-badge">Sensors</span>
+                            </div>
+                            <p class="project-desc">First-semester build where an Arduino Uno and ultrasonic sensor open the lid automatically and close it after a delay.</p>
+                            <p class="project-desc"><strong>Dates:</strong> Nov 2023 – Dec 2023</p>
+                            <p class="project-desc"><strong>Associated With:</strong> Sukkur IBA University</p>
+                            <a class="project-link" href="#">View Project</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section-padding">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <span>Journey</span>
+                    <h2>Experience & Achievements</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item fade-in delay-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Python Programming Intern</h4>
+                            <span class="role">Codealpha</span>
+                            <span class="date">Internship</span>
+                            <p>Gained hands-on experience in Python development, working on real-world coding tasks and debugging.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in delay-2">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Front-End Web Developer Intern</h4>
+                            <span class="role">Elevvo Pathways</span>
+                            <span class="date">Sep 2025 – Present (6 months) | Remote</span>
+                            <p>Gaining hands-on experience in front-end web development through real-world projects and industry-relevant tools. Enhancing skills in HTML, CSS, JavaScript, and responsive design.</p>
+                            <a class="project-link" href="#">View Internship</a>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in delay-3">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Graphic Designer Intern</h4>
+                            <span class="role">MLSA MUET KHAIRPUR</span>
+                            <span class="date">Feb 2025 – Present (1 yr 1 mo) | Remote</span>
+                            <p>Responsible for creating visually appealing digital content and enhancing brand identity through innovative graphic design solutions. Worked closely with the marketing team and incorporated feedback to deliver high-quality design projects.</p>
+                            <a class="project-link" href="#">View Internship</a>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in delay-2">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Freelance Designer & Editor</h4>
+                            <span class="role">Self-Employed</span>
+                            <span class="date">Ongoing</span>
+                            <p>Delivered creative graphic design and video editing services, including logos, posters, banners, and business cards for clients.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in delay-3">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Member & Scholar</h4>
+                            <span class="role">Sukkur IBA University</span>
+                            <span class="date">2023 - Present</span>
+                            <p>Active member of the Computer Systems Engineering Society and the Emerging Scholars of Thar Program.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in delay-1">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Published Writer</h4>
+                            <span class="role">Literary Achievement</span>
+                            <span class="date">2023</span>
+                            <p>Submitted the short story “رت جي ٻوڏ” for the prestigious Commonwealth Short Story Prize.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding contact-section">
+            <div class="container fade-in">
+                <h2>Let's Connect</h2>
+                <p style="color: rgba(255,255,255,0.8); margin-top: 10px;">Open to internships, collaborations, and freelance projects.</p>
+                
+                <div class="contact-links">
+                    <a href="https://www.linkedin.com/in/jai-kumar-ajro/" target="_blank" class="contact-btn">
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/ajrotech" target="_blank" class="contact-btn">
+                        <span>GitHub</span>
+                    </a>
+                    <a href="mailto:jaikumarofficial1019@gmail.com" class="contact-btn">
+                        <span>Email Me</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Jai Kumar (Ajro). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
