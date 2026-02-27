@@ -227,21 +227,69 @@ body.theme-dark .hero {
     max-width: 550px;
 }
 
+/* --- PROFILE PICTURE WRAPPER --- */
 .hero-image {
     position: relative;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
-.hero-image img {
+/* Decorative glow ring behind the photo */
+.hero-image::before {
+    content: '';
+    position: absolute;
+    width: min(390px, 84vw);
+    height: min(390px, 84vw);
     border-radius: 50%;
-    box-shadow: var(--shadow-hover);
-    border: 6px solid white;
+    background: conic-gradient(
+        var(--primary) 0deg,
+        var(--accent) 120deg,
+        var(--primary-dark) 240deg,
+        var(--primary) 360deg
+    );
+    animation: spin-ring 8s linear infinite;
+    z-index: 0;
+}
+
+@keyframes spin-ring {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+/* The circular photo frame */
+.profile-pic-frame {
+    position: relative;
+    z-index: 1;
     width: min(360px, 80vw);
-    aspect-ratio: 1 / 1;
+    height: min(360px, 80vw);
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--bg-white);
+    box-shadow: 0 20px 60px rgba(0, 150, 136, 0.35), 0 8px 24px rgba(0,0,0,0.15);
+    transition: var(--transition);
+}
+
+.profile-pic-frame:hover {
+    box-shadow: 0 28px 80px rgba(0, 150, 136, 0.5), 0 12px 32px rgba(0,0,0,0.2);
+    transform: scale(1.03);
+}
+
+/* The actual image — zoomed in cleanly inside the circle */
+.profile-pic-frame img {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
-    object-position: 50% 0%;
-    transform: scale(1.36);
+    object-position: 50% 15%;   /* Adjust vertical focus: lower % = higher in frame */
+    transform: scale(1.15);     /* Gentle zoom — keeps face prominent */
+    transform-origin: center 20%;
+    transition: transform 0.5s ease;
+    display: block;
+}
+
+.profile-pic-frame:hover img {
+    transform: scale(1.22);
+    transform-origin: center 20%;
 }
 
 @keyframes morph {
@@ -478,7 +526,15 @@ footer {
 @media (max-width: 768px) {
     .hero-grid { grid-template-columns: 1fr; text-align: center; }
     .hero-buttons { justify-content: center; flex-wrap: nowrap; }
-    .hero-image { display: none; }
+    .hero-image { display: flex; justify-content: center; margin-bottom: 30px; }
     .hero-content h1 { font-size: 2.2rem; }
     .nav-links { display: none; } /* Simplified for this single file demo */
+    .hero-image::before {
+        width: min(310px, 84vw);
+        height: min(310px, 84vw);
+    }
+    .profile-pic-frame {
+        width: min(290px, 80vw);
+        height: min(290px, 80vw);
+    }
 }
